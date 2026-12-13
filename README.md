@@ -49,5 +49,5 @@ I'm currently offering a [free AWS cost and security check](https://www.zaneatla
 - Project inquiries: [zaneatlas.com/contact](https://www.zaneatlas.com/contact)
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=aizenio&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=aizenio&base=1034&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
 </div>
