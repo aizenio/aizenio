@@ -37,7 +37,6 @@ I'm currently offering a [free AWS cost and security check](https://www.zaneatla
 | Repo | What it is |
 | --- | --- |
 | [databases-in-eks](https://github.com/aizenio/databases-in-eks) | Terraform for an EKS cluster running a StackGres PostgreSQL platform, reusing an existing VPC |
-| [isha-portfolio](https://github.com/aizenio/isha-portfolio) | A scroll-driven portfolio built with Next.js 16, React 19, Tailwind v4, Motion and three.js |
 | [saas-boilerplate](https://github.com/aizenio/saas-boilerplate) | A Next.js starter for SaaS products |
 | [open-diagram-studio](https://github.com/malu80/open-diagram-studio) | Contributions to an open-source, local-first diagram editor |
 
@@ -45,7 +44,7 @@ I'm currently offering a [free AWS cost and security check](https://www.zaneatla
 
 - Studio: [zaneatlas.com](https://www.zaneatlas.com)
 - Portfolio: [kevinhenry.me](https://www.kevinhenry.me)
-- LinkedIn: add your profile link here
+- LinkedIn: [linkedin.com/in/kevinhenry2001](https://www.linkedin.com/in/kevinhenry2001/)
 - Project inquiries: [zaneatlas.com/contact](https://www.zaneatlas.com/contact)
 
 <div align="center">
