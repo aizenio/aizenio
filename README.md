@@ -24,10 +24,13 @@ I'm currently offering a [free AWS cost and security check](https://www.zaneatla
 
 ## On GitHub
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg">
+  <img alt="GitHub at a glance: 618 contributions, 45 pull requests, 8 code reviews in the last 12 months" src="assets/dashboard-light.svg" width="100%">
+</picture>
+
 - Here since **2020**. Early repos are Flutter/Dart apps, a C++ project and a payment gateway, from when I was learning.
 - Since then the work has moved to TypeScript and Python, and most of it is client and studio work in private repositories. That is why the contribution graph is busier than the public repo list.
-- **618 contributions** in the last year, including 45 pull requests and 8 reviews.
-- Member of [The-Cosmic-Cartographers](https://github.com/The-Cosmic-Cartographers) and [DSU-cst](https://github.com/DSU-cst).
 
 ## Public work worth a look
 
@@ -37,7 +40,6 @@ I'm currently offering a [free AWS cost and security check](https://www.zaneatla
 | [isha-portfolio](https://github.com/aizenio/isha-portfolio) | A scroll-driven portfolio built with Next.js 16, React 19, Tailwind v4, Motion and three.js |
 | [saas-boilerplate](https://github.com/aizenio/saas-boilerplate) | A Next.js starter for SaaS products |
 | [open-diagram-studio](https://github.com/malu80/open-diagram-studio) | Contributions to an open-source, local-first diagram editor |
-| [terralens](https://github.com/The-Cosmic-Cartographers/terralens) | Python project in The-Cosmic-Cartographers |
 
 ## Get in touch
 
@@ -47,6 +49,5 @@ I'm currently offering a [free AWS cost and security check](https://www.zaneatla
 - Project inquiries: [zaneatlas.com/contact](https://www.zaneatlas.com/contact)
 
 <div align="center">
-  <p>Visitor count</p>
-  <img src="https://profile-counter.glitch.me/aizenio/count.svg" alt="Visitor's Count" />
+  <img src="https://komarev.com/ghpvc/?username=aizenio&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
 </div>
