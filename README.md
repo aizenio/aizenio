@@ -45,3 +45,8 @@ I'm currently offering a [free AWS cost and security check](https://www.zaneatla
 - Portfolio: [kevinhenry.me](https://www.kevinhenry.me)
 - LinkedIn: add your profile link here
 - Project inquiries: [zaneatlas.com/contact](https://www.zaneatlas.com/contact)
+
+<div align="center">
+  <p>Visitor count</p>
+  <img src="https://profile-counter.glitch.me/aizenio/count.svg" alt="Visitor's Count" />
+</div>
